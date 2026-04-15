@@ -1,0 +1,33 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.packages
+*.iml
+.metadata
+.pubspec.lock
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.podspec
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.apk
